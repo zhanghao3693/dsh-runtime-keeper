@@ -1,9 +1,9 @@
-/* Client half of @local/dsh-runtime-keeper: Settings → 运行时版本 group.
+/* Client half of @dpharness/dsh-runtime-keeper: Settings → 运行时版本 group.
  * Reads the Host keeper API over same-origin fetch (owner-admitted by the
  * connection plugin) and renders status + check / switch / rollback controls.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-runtime-keeper',
+  id: '@dpharness/dsh-runtime-keeper',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

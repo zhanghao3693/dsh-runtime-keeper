@@ -1,3 +1,3 @@
 - insert:
     - id: dsh-runtime-keeper
-      name: '@local/dsh-runtime-keeper'
+      name: '@dpharness/dsh-runtime-keeper'

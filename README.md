@@ -16,6 +16,8 @@ Actions: check for updates, switch (same-major only, staging install + smoke tes
 
 ```bash
 dsh plugin install github:zhanghao3693/dsh-runtime-keeper
+# or from npm:
+npm install @dpharness/dsh-runtime-keeper
 ```
 
 ## Where it appears

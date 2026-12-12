@@ -1,4 +1,4 @@
-/** Host half of @local/dsh-runtime-keeper: version keeper API + model-facing tools. */
+/** Host half of @dpharness/dsh-runtime-keeper: version keeper API + model-facing tools. */
 import { status, runCheck, switchTo, rollback } from './lib/keeper.js';
 
 const ROUTE = '/dsh-runtime-keeper';
