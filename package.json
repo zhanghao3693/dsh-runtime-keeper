@@ -1,5 +1,5 @@
 {
-  "name": "@dpharness/dsh-runtime-keeper",
+  "name": "dsh-runtime-keeper",
   "version": "1.0.0",
   "type": "module",
   "description": "DSH runtime version keeper: CLI + Node runtime + Desktop status, check and switch, surfaced in Settings.",
