@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Runtime Version Keeper",
+    "description": "Tracks and switches DSH CLI, Node runtime and Desktop app versions; check for updates and roll back from Settings."
+  },
+  "group": { "title": "Runtime Versions" },
+  "cli": {
+    "title": "CLI (dsh command)",
+    "installed": "Installed",
+    "available": "Latest on channel",
+    "channel": "Channel",
+    "check": "Check for updates",
+    "switch": "Switch to latest",
+    "rollback": "Rollback",
+    "none": "Up to date",
+    "checking": "Checking…",
+    "switched": "Switched to {v} (previous kept for rollback)",
+    "rollbackDone": "Rolled back to {v}",
+    "error": "Action failed: {e}"
+  },
+  "node": {
+    "title": "Node runtime",
+    "version": "Version",
+    "engines": "engines.node",
+    "path": "Symlink"
+  },
+  "desktop": {
+    "title": "Desktop (DeepSeek Harness)",
+    "installed": "Installed",
+    "latest": "Latest on channel",
+    "stable": "Stable",
+    "nightly": "Nightly",
+    "zip": "Downloaded installer: {p} (quit the app, drag into Applications to replace)",
+    "notFound": "Desktop app not found"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Failed to load: {e}"
+  }
+}

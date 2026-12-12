@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "运行时版本管家",
+    "description": "跟踪并切换 DSH CLI、Node 运行时与桌面端版本；在设置里检查更新、回滚。"
+  },
+  "group": { "title": "运行时版本" },
+  "cli": {
+    "title": "CLI（dsh 命令）",
+    "installed": "已安装",
+    "available": "通道最新",
+    "channel": "通道",
+    "check": "检查更新",
+    "switch": "切换到最新",
+    "rollback": "回滚上一版",
+    "none": "无更新",
+    "checking": "检查中…",
+    "switched": "已切换到 {v}（旧版保留可回滚）",
+    "rollbackDone": "已回滚到 {v}",
+    "error": "操作失败：{e}"
+  },
+  "node": {
+    "title": "Node 运行时",
+    "version": "版本",
+    "engines": "engines.node",
+    "path": "软链"
+  },
+  "desktop": {
+    "title": "桌面端（DeepSeek Harness）",
+    "installed": "已安装",
+    "latest": "通道最新",
+    "stable": "稳定版",
+    "nightly": "内测版",
+    "zip": "已下载安装包：{p}（退出 App 后拖入 Applications 替换即可）",
+    "notFound": "未找到桌面端"
+  },
+  "common": {
+    "loading": "加载中…",
+    "error": "加载失败：{e}"
+  }
+}
