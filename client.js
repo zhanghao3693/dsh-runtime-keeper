@@ -35,6 +35,7 @@ window.__ModuleLoader__.load({
         'desktop.nightly': '内测版',
         'desktop.zip': '已下载安装包：{p}（退出 App 后拖入 Applications 替换即可）',
         'desktop.notFound': '未找到桌面端',
+        'desktop.sameChannel': '两通道当前发布同一版本（上游 feed 现状，非显示错误）',
         'common.loading': '加载中…',
         'common.error': '加载失败：{e}',
       },
@@ -63,6 +64,7 @@ window.__ModuleLoader__.load({
         'desktop.nightly': 'Nightly',
         'desktop.zip': 'Downloaded installer: {p} (quit the app, drag into Applications to replace)',
         'desktop.notFound': 'Desktop app not found',
+        'desktop.sameChannel': 'Both channels currently publish the same version (upstream feed state, not a display error)',
         'common.loading': 'Loading…',
         'common.error': 'Failed to load: {e}',
       },
@@ -189,6 +191,9 @@ window.__ModuleLoader__.load({
         ),
         d && d.downloadedZip
           ? h(StatusLine, { text: t('desktop.zip', { p: d.downloadedZip.split('/').pop() }) })
+          : null,
+        d && d.latest && d.latest.stable?.version && d.latest.stable.version === d.latest.nightly?.version
+          ? h(StatusLine, { text: t('desktop.sameChannel') })
           : null,
       );
     }
